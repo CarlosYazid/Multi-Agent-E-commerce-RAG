@@ -1,7 +1,7 @@
 [project]
 name = "multi-agent-e-commerce-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Sistema multi-agente de atención al cliente para e-commerce"
 readme = "README.md"
 authors = [
     { name = "Carlos Yazid", email = "140143753+CarlosYazid@users.noreply.github.com" }
