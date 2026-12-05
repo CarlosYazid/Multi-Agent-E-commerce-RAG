@@ -236,6 +236,7 @@ def build_inventory_agent() -> Agent:
     
     model = BedrockModel(
         model_id=config.WORKER_MODEL_ID,
+        temperature=0.1,
         region_name=config.AWS_REGION,
     )
 
@@ -351,6 +352,7 @@ def build_refund_agent() -> Agent:
     """
     model = BedrockModel(
         model_id=config.WORKER_MODEL_ID,
+        temperature=0.1,
         region_name=config.AWS_REGION,
     )
 
@@ -452,6 +454,7 @@ def build_policy_agent() -> Agent:
     """
     retriever_model = BedrockModel(
         model_id=config.WORKER_MODEL_ID,
+        temperature=0.0,
         region_name=config.AWS_REGION,
     )
 
@@ -563,6 +566,7 @@ def build_policy_agent() -> Agent:
 
     coordinator_model = BedrockModel(
         model_id=config.WORKER_MODEL_ID,
+        temperature=0.2,
         region_name=config.AWS_REGION,
     )
 
@@ -593,6 +597,7 @@ def build_communication_agent() -> Agent:
     """
     model = BedrockModel(
         model_id=config.WORKER_MODEL_ID,
+        temperature=0.3,
         region_name=config.AWS_REGION,
     )
 
