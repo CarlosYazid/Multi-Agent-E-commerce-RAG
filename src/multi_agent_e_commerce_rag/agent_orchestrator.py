@@ -654,6 +654,7 @@ def build_orchestrator_agent(
     """
     model = BedrockModel(
         model_id=config.ORCHESTRATOR_MODEL_ID,
+        temperature=0.0,
         region_name=config.AWS_REGION,
     )
 
